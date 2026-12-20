@@ -79,8 +79,8 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
     <div class="hero-copy">
       <p class="open"><span class="dot"></span>Open to jobs and freelance projects</p>
       <h1>I’m Muhammad Fahad</h1>
-      <p class="role"><span class="sr">AI Automation and Python Backend Developer</span><span aria-hidden="true"><span id="typed">AI Automation Developer</span><span class="caret"></span></span></p>
-      <p class="lead">I build AI agents, automations and the backends behind them. I’m currently working on MCP and RAG projects as an intern at WebHive Technologies.</p>
+      <p class="role"><span class="sr">AI Automation, RAG and Django Developer</span><span aria-hidden="true"><span id="typed">AI Automation Developer</span><span class="caret"></span></span></p>
+      <p class="lead">I build AI agents, RAG systems, automations and complete Django web apps, with the tests behind them. I’m currently working on MCP and RAG projects as an intern at WebHive Technologies.</p>
       <div class="row">
         <a class="btn primary" href="#projects">View my work</a>
         <a class="btn ghost" href="assets/Muhammad-Fahad-CV.pdf" download>Download CV <svg class="ic" viewBox="0 0 24 24"><use href="#i-down"/></svg></a>
@@ -109,6 +109,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
 <section id="projects">
   <div class="container">
     <h2 class="reveal">Projects I’ve built</h2>
+    <nav class="jump reveal" aria-label="Project groups"><a href="#web">Websites</a><a href="#rag">RAG and AI agents</a><a href="#auto">AI automations</a></nav>
 
     <article class="feature lead-project glass reveal">
       <div class="gallery"><div class="stage"><img src="assets/shots/leadmorrow-site.webp" width="1280" height="800" loading="lazy" alt="Leadmorrow: landing page"></div><div class="thumbs"><button type="button" data-src="assets/shots/leadmorrow-site.webp" data-alt="Leadmorrow: landing page" aria-pressed="true" aria-label="Show landing page"><img src="assets/shots/leadmorrow-site.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/leadmorrow-home.webp" data-alt="Leadmorrow: home screen" aria-pressed="false" aria-label="Show home screen"><img src="assets/shots/leadmorrow-home.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/leadmorrow-leads.webp" data-alt="Leadmorrow: lead list" aria-pressed="false" aria-label="Show lead list"><img src="assets/shots/leadmorrow-leads.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/leadmorrow-campaigns.webp" data-alt="Leadmorrow: campaigns" aria-pressed="false" aria-label="Show campaigns"><img src="assets/shots/leadmorrow-campaigns.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/leadmorrow-inbox.webp" data-alt="Leadmorrow: reply inbox" aria-pressed="false" aria-label="Show reply inbox"><img src="assets/shots/leadmorrow-inbox.webp" width="1280" height="800" loading="lazy" alt=""></button></div></div>
@@ -148,7 +149,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       </div>
     </article>
 
-    <h3 class="sub reveal">Websites</h3>
+    <h3 class="sub reveal" id="web">Websites</h3>
     <div class="cards">
       <article class="card glass reveal">
         <div class="gallery"><div class="stage"><img src="assets/shots/oakfall-home.webp" width="1280" height="800" loading="lazy" alt="Oakfall: home page"></div><div class="thumbs"><button type="button" data-src="assets/shots/oakfall-home.webp" data-alt="Oakfall: home page" aria-pressed="true" aria-label="Show home page"><img src="assets/shots/oakfall-home.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/oakfall-menu.webp" data-alt="Oakfall: menu" aria-pressed="false" aria-label="Show menu"><img src="assets/shots/oakfall-menu.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/oakfall-reserve.webp" data-alt="Oakfall: table booking" aria-pressed="false" aria-label="Show table booking"><img src="assets/shots/oakfall-reserve.webp" width="1280" height="800" loading="lazy" alt=""></button></div></div>
@@ -180,7 +181,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       </article>
     </div>
 
-    <h3 class="sub reveal">RAG and AI agents</h3>
+    <h3 class="sub reveal" id="rag">RAG and AI agents</h3>
     <div class="cards three">
       <article class="card glass reveal">
         <div class="stage"><img src="assets/shots/ai-financial.webp" width="1280" height="800" loading="lazy" alt="Financial Filings Analyst: answer with page citation"></div>
@@ -205,7 +206,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       </article>
     </div>
 
-    <h3 class="sub reveal">AI automations</h3>
+    <h3 class="sub reveal" id="auto">AI automations</h3>
     <div class="cards">
       <article class="card glass reveal">
         <div class="thumb"><img src="assets/shots/flow-email.svg" width="1280" height="640" loading="lazy" alt="n8n workflow: a Gmail trigger filters each email, an AI agent reads it and the reply is saved as a draft"></div>
@@ -286,9 +287,9 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       <p>I’m a final-year software engineering student based in Pakistan. I like the part of AI work that happens after the demo: checking what the model wrote, handling failures and testing the backend it depends on.</p>
       <p>I speak English, Urdu and Punjabi.</p>
       <dl class="skills">
-        <div><dt>AI and LLMs</dt><dd>AI agents, RAG, MCP, tool calling, LangChain, OpenAI and Groq APIs</dd></div>
+        <div><dt>AI and LLMs</dt><dd>AI agents, RAG, MCP, tool calling, LangChain, LangGraph, Qdrant, hybrid search (BM25 + embeddings), Gemini, OpenAI and Groq APIs</dd></div>
         <div><dt>Automation</dt><dd>n8n, webhooks, Retell AI, Vapi, Apify, Google Workspace, Slack</dd></div>
-        <div><dt>Backend</dt><dd>Python, Django, Django REST Framework, FastAPI, Node.js, PostgreSQL, MySQL</dd></div>
+        <div><dt>Backend</dt><dd>Python, Django, Django REST Framework, FastAPI, Node.js, PostgreSQL, MySQL, Stripe payments</dd></div>
         <div><dt>Frontend</dt><dd>JavaScript, TypeScript, React, Next.js, Tailwind CSS, PySide6</dd></div>
         <div><dt>DevOps and testing</dt><dd>Docker, GitHub Actions, Linux, Git, Vercel, pytest</dd></div>
       </dl>

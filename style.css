@@ -152,6 +152,9 @@ section { padding: 6rem 0; }
 .card > p:not(.tags, .acts) { color: var(--muted); }
 .card .acts { margin-top: auto; padding-top: .4rem; }
 .sub { font-size: 1.5rem; margin: 3.5rem 0 1.4rem; letter-spacing: -.01em; }
+.jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin: -1.2rem 0 2.2rem; }
+.jump a { border: 1px solid var(--line); border-radius: 999px; padding: .4rem 1rem; font-size: .92rem; font-weight: 600; color: var(--muted); text-decoration: none; transition: color .2s ease, border-color .2s ease; }
+.jump a:hover, .jump a:focus-visible { color: var(--text); border-color: var(--accent); }
 .acts { display: flex; flex-wrap: wrap; gap: .7rem; }
 .fine { font-size: .88rem; }
 .gallery { min-width: 0; }
