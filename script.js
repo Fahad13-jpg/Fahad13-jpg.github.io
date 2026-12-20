@@ -49,7 +49,7 @@ $$('.reveal').forEach((el) => seen.observe(el));
 
 /* Typing headline */
 if (!calm) {
-  const roles = ['AI Automation Developer', 'Python Backend Developer', 'AI Agent Builder'];
+  const roles = ['AI Automation Developer', 'Django Web Developer', 'RAG and AI Agent Builder', 'Python Backend Developer'];
   const out = $('#typed');
   let r = 0, n = roles[0].length, erasing = true;
   const tick = () => {
