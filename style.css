@@ -149,14 +149,16 @@ section { padding: 6rem 0; }
 .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
 .card { display: flex; flex-direction: column; gap: .9rem; padding: 1.4rem; }
 .card h4 { font-size: 1.25rem; line-height: 1.2; margin-top: .3rem; }
-.card > p:not(.tags, .acts) { color: var(--muted); }
+.card > p:not(.tags, .acts, .meta) { color: var(--muted); }
 .card .acts { margin-top: auto; padding-top: .4rem; }
-.sub { font-size: 1.5rem; margin: 3.5rem 0 1.4rem; letter-spacing: -.01em; }
+.sub { scroll-margin-top: 2rem; font-size: 1.5rem; margin: 3.5rem 0 1.4rem; letter-spacing: -.01em; }
 .jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin: -1.2rem 0 2.2rem; }
 .jump a { border: 1px solid var(--line); border-radius: 999px; padding: .4rem 1rem; font-size: .92rem; font-weight: 600; color: var(--muted); text-decoration: none; transition: color .2s ease, border-color .2s ease; }
 .jump a:hover, .jump a:focus-visible { color: var(--text); border-color: var(--accent); }
 .acts { display: flex; flex-wrap: wrap; gap: .7rem; }
 .fine { font-size: .88rem; }
+.under { color: var(--muted); margin-top: 1.2rem; }
+.card .meta { margin-top: -.6rem; }
 .gallery { min-width: 0; }
 .stage { border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 10; background: var(--card-2); }
 .stage img { width: 100%; height: 100%; object-fit: cover; }
@@ -170,6 +172,9 @@ section { padding: 6rem 0; }
 .flip-side .gallery { order: 2; }
 .outcrop .gallery { background: linear-gradient(140deg, #6b1a4e, #24122b); }
 .outcrop .thumbs button[aria-pressed="true"] { border-color: #e598a4; }
+.pilot .gallery { background: linear-gradient(140deg, #1d6b57, #0c2a23); }
+.pilot .thumbs button[aria-pressed="true"] { border-color: #b3e2cd; }
+.chatbot .gallery { background: linear-gradient(140deg, #8f2f63, #2c0f26); }
 .cards.three { grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
 .cards.three .stage { aspect-ratio: 16 / 10; }
 .more { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; margin-top: 2.5rem; padding-top: 1.8rem; border-top: 1px solid var(--line); }
