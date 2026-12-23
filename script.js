@@ -64,7 +64,7 @@ if (!calm) {
 }
 
 /* Screenshot galleries */
-$$('.gallery').forEach((g) => {
+$$('.gallery:not(.media)').forEach((g) => {
   const main = $('.stage img', g), thumbs = $$('.thumbs button', g);
   thumbs.forEach((b) => b.addEventListener('click', () => {
     main.src = b.dataset.src;
@@ -73,6 +73,52 @@ $$('.gallery').forEach((g) => {
     if (!calm) main.animate([{ opacity: .3 }, { opacity: 1 }], { duration: 250, easing: 'ease-out' });
   }));
 });
+
+/* Project videos and photos */
+const viewer = $('#viewer');
+$$('.media').forEach((g) => {
+  const video = $('video', g), play = $('.play', g), thumbs = $$('.thumbs button', g);
+  video.controls = false;
+  play.addEventListener('click', () => { video.play().catch(() => {}); video.focus({ preventScroll: true }); });
+  video.addEventListener('play', () => {
+    video.controls = true; play.hidden = true;
+    $$('.media video').forEach((v) => { if (v !== video) v.pause(); });
+  });
+  video.addEventListener('ended', () => { video.controls = false; play.hidden = false; video.load(); });
+  thumbs.forEach((b) => b.addEventListener('click', () => {
+    const show = b.dataset.show;
+    if (show !== 'video') video.pause();
+    video.hidden = show !== 'video';
+    play.hidden = show !== 'video' || video.controls;
+    $$('.zoom', g).forEach((a) => { a.hidden = a.dataset.of !== show; });
+    thumbs.forEach((t) => t.setAttribute('aria-pressed', t === b));
+  }));
+  $$('.zoom', g).forEach((a) => a.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const big = $('img', viewer);
+    big.src = a.href; big.alt = $('img', a).alt;
+    viewer.showModal();
+  }));
+});
+viewer.addEventListener('click', () => viewer.close());
+
+/* Project filter */
+const filters = $$('[data-filter]'), groups = $$('[data-group]');
+function showGroup(name) {
+  groups.forEach((g) => {
+    g.hidden = name !== 'all' && g.dataset.group !== name;
+    if (g.hidden) $$('video', g).forEach((v) => v.pause());
+  });
+  filters.forEach((f) => f.dataset.filter === name ? f.setAttribute('aria-current', 'true') : f.removeAttribute('aria-current'));
+}
+filters.forEach((f) => f.addEventListener('click', (e) => {
+  e.preventDefault();
+  showGroup(f.dataset.filter);
+  const top = $('#projects').getBoundingClientRect().top + scrollY + 40;
+  if (scrollY > top) scrollTo({ top, behavior: 'instant' });
+}));
+showGroup('all');
 
 /* Dashed line that winds down the page */
 const sky = $('#atmosphere');

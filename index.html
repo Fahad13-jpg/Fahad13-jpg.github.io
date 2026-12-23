@@ -109,9 +109,9 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
 <section id="projects">
   <div class="container">
     <h2 class="reveal">Projects I’ve built</h2>
-    <nav class="jump reveal" aria-label="Project groups"><a href="#web">Websites</a><a href="#rag">RAG and AI agents</a><a href="#auto">AI automations</a></nav>
+    <nav class="jump" aria-label="Project groups"><a href="#projects" data-filter="all">All <span>21</span></a><a href="#rag" data-filter="ai">AI assistants <span>8</span></a><a href="#auto" data-filter="auto">Automations <span>7</span></a><a href="#web" data-filter="web">Websites <span>6</span></a></nav>
 
-    <article class="feature lead-project glass reveal">
+    <article class="feature lead-project glass reveal" data-group="web">
       <div class="gallery"><div class="stage"><img src="assets/shots/leadmorrow-site.webp" width="1280" height="800" loading="lazy" alt="Leadmorrow: landing page"></div><div class="thumbs"><button type="button" data-src="assets/shots/leadmorrow-site.webp" data-alt="Leadmorrow: landing page" aria-pressed="true" aria-label="Show landing page"><img src="assets/shots/leadmorrow-site.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/leadmorrow-home.webp" data-alt="Leadmorrow: home screen" aria-pressed="false" aria-label="Show home screen"><img src="assets/shots/leadmorrow-home.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/leadmorrow-leads.webp" data-alt="Leadmorrow: lead list" aria-pressed="false" aria-label="Show lead list"><img src="assets/shots/leadmorrow-leads.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/leadmorrow-campaigns.webp" data-alt="Leadmorrow: campaigns" aria-pressed="false" aria-label="Show campaigns"><img src="assets/shots/leadmorrow-campaigns.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/leadmorrow-inbox.webp" data-alt="Leadmorrow: reply inbox" aria-pressed="false" aria-label="Show reply inbox"><img src="assets/shots/leadmorrow-inbox.webp" width="1280" height="800" loading="lazy" alt=""></button></div></div>
       <div class="feature-copy">
         <p class="meta">Final-year project, team of two. I built the backend.</p>
@@ -124,7 +124,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       </div>
     </article>
 
-    <article class="feature lead-project pilot flip-side glass reveal">
+    <article class="feature lead-project pilot flip-side glass reveal" data-group="web">
       <div class="gallery"><div class="stage"><img src="assets/shots/pilot-home.webp" width="1280" height="800" loading="lazy" alt="Pilot & Main: home page"></div><div class="thumbs"><button type="button" data-src="assets/shots/pilot-home.webp" data-alt="Pilot & Main: home page" aria-pressed="true" aria-label="Show home page"><img src="assets/shots/pilot-home.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/pilot-board.webp" data-alt="Pilot & Main: office day board" aria-pressed="false" aria-label="Show office day board"><img src="assets/shots/pilot-board.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/pilot-book.webp" data-alt="Pilot & Main: booking a visit" aria-pressed="false" aria-label="Show booking a visit"><img src="assets/shots/pilot-book.webp" width="1280" height="800" loading="lazy" alt=""></button></div></div>
       <div class="feature-copy">
         <p class="meta">Website for a heating, cooling and plumbing company, 2026</p>
@@ -137,8 +137,8 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       </div>
     </article>
 
-    <article class="feature lead-project chatbot glass reveal">
-      <div class="gallery"><div class="stage"><img src="assets/shots/ai-chatbot.webp" width="1280" height="800" loading="lazy" alt="Website Chatbot: answering a question and offering appointment times"></div></div>
+    <article class="feature lead-project chatbot glass reveal" data-group="ai">
+      <div class="gallery media"><div class="stage"><video src="assets/media/chatbot.mp4" poster="assets/media/chatbot-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="Website Chatbot: short video"></video><button type="button" class="play" aria-label="Play the Website Chatbot video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/chatbot-proof.webp" aria-label="Open larger: a right answer from the website, and an honest “I don’t know”"><img src="assets/media/chatbot-proof.webp" width="1280" height="960" loading="lazy" alt="Website Chatbot: a right answer from the website, and an honest “I don’t know”"></a><a class="zoom" hidden data-of="how" href="assets/media/chatbot-how.webp" aria-label="Open larger: from the website pages to a booked visit"><img src="assets/media/chatbot-how.webp" width="1280" height="960" loading="lazy" alt="Website Chatbot: from the website pages to a booked visit"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/chatbot-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: a right answer from the website, and an honest “I don’t know”"><img src="assets/media/chatbot-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: from the website pages to a booked visit"><img src="assets/media/chatbot-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
       <div class="feature-copy">
         <p class="meta">Turns visitors into customers</p>
         <h3>Website Chatbot</h3>
@@ -150,7 +150,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       </div>
     </article>
 
-    <article class="feature flip-side glass reveal">
+    <article class="feature flip-side glass reveal" data-group="ai">
       <div class="shot"><img src="assets/code-agent.webp" width="936" height="719" loading="lazy" alt="Main menu of Space Fractions, a desktop game generated by the agent"></div>
       <div class="feature-copy">
         <p class="meta">Windows desktop app, 2026</p>
@@ -162,7 +162,128 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       </div>
     </article>
 
-    <h3 class="sub reveal" id="web">Websites</h3>
+    <div data-group="ai">
+    <h3 class="sub reveal" id="rag">AI assistants and RAG</h3>
+    <p class="intro reveal">Tools that answer from your documents and say so when they don’t know.</p>
+    <div class="cards three">
+      <article class="card glass reveal">
+        <div class="gallery media"><div class="stage"><video src="assets/media/excel.mp4" poster="assets/media/excel-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="Document to Excel: short video"></video><button type="button" class="play" aria-label="Play the Document to Excel video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/excel-proof.webp" aria-label="Open larger: totals that don’t add up turn yellow"><img src="assets/media/excel-proof.webp" width="1280" height="960" loading="lazy" alt="Document to Excel: totals that don’t add up turn yellow"></a><a class="zoom" hidden data-of="how" href="assets/media/excel-how.webp" aria-label="Open larger: from scans and photos to a checked spreadsheet"><img src="assets/media/excel-how.webp" width="1280" height="960" loading="lazy" alt="Document to Excel: from scans and photos to a checked spreadsheet"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/excel-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: totals that don’t add up turn yellow"><img src="assets/media/excel-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: from scans and photos to a checked spreadsheet"><img src="assets/media/excel-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+        <h4>Document to Excel</h4>
+        <p class="meta">No more typing in invoices</p>
+        <p>Drop in PDFs, scans or phone photos and download a clean Excel file. Every sum is added up again, and anything doubtful turns yellow, so you know what to check. Read 18 of 19 totals correctly on real receipts.</p>
+        <p class="tags"><span>LangChain</span><span>Gemini vision</span><span>FastAPI</span></p>
+        <p class="acts"><a class="btn primary small" href="https://document-to-excel.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/document-to-excel" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="gallery media"><div class="stage"><video src="assets/media/whatsapp.mp4" poster="assets/media/whatsapp-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="WhatsApp Ordering Assistant: short video"></video><button type="button" class="play" aria-label="Play the WhatsApp Ordering Assistant video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/whatsapp-proof.webp" aria-label="Open larger: the exact total, and a complaint passed to a person"><img src="assets/media/whatsapp-proof.webp" width="1280" height="960" loading="lazy" alt="WhatsApp Ordering Assistant: the exact total, and a complaint passed to a person"></a><a class="zoom" hidden data-of="how" href="assets/media/whatsapp-how.webp" aria-label="Open larger: from a message to the kitchen"><img src="assets/media/whatsapp-how.webp" width="1280" height="960" loading="lazy" alt="WhatsApp Ordering Assistant: from a message to the kitchen"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/whatsapp-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: the exact total, and a complaint passed to a person"><img src="assets/media/whatsapp-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: from a message to the kitchen"><img src="assets/media/whatsapp-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+        <h4>WhatsApp Ordering Assistant</h4>
+        <p class="meta">Takes orders while you work</p>
+        <p>Customers ask about the menu and order in a normal chat. The total always comes from the real prices, and nothing is ordered until the customer says yes. Complaints go to a person. Passed 22 of 24 test conversations, shown in a simulator.</p>
+        <p class="tags"><span>LangGraph</span><span>Qdrant</span><span>FastAPI</span><span>WhatsApp API</span></p>
+        <p class="acts"><a class="btn primary small" href="https://whatsapp-assistant-fahad13.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/whatsapp-assistant" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="gallery media"><div class="stage"><video src="assets/media/datachat.mp4" poster="assets/media/datachat-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="Data Chat: short video"></video><button type="button" class="play" aria-label="Play the Data Chat video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/datachat-proof.webp" aria-label="Open larger: an answer with its chart and the query behind it"><img src="assets/media/datachat-proof.webp" width="1280" height="960" loading="lazy" alt="Data Chat: an answer with its chart and the query behind it"></a><a class="zoom" hidden data-of="how" href="assets/media/datachat-how.webp" aria-label="Open larger: from Excel files to a clear answer"><img src="assets/media/datachat-how.webp" width="1280" height="960" loading="lazy" alt="Data Chat: from Excel files to a clear answer"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/datachat-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: an answer with its chart and the query behind it"><img src="assets/media/datachat-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: from Excel files to a clear answer"><img src="assets/media/datachat-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+        <h4>Data Chat</h4>
+        <p class="meta">Ask your spreadsheet a question</p>
+        <p>Upload Excel or CSV files and ask “Which store earned the most this year?” You get the number, a chart and the working behind it. Every figure is taken from your data by code, not written by the AI. 24 of 25 test questions right.</p>
+        <p class="tags"><span>LangGraph</span><span>SQL</span><span>Qdrant</span><span>FastAPI</span></p>
+        <p class="acts"><a class="btn primary small" href="https://data-chat-fahad13.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/data-chat" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="stage"><img src="assets/shots/ai-support.webp" width="1280" height="800" loading="lazy" alt="Multi-Business Support Agent: support chat"></div>
+        <h4>Multi-Business Support Agent</h4>
+        <p class="meta">Customer support that knows its limits</p>
+        <p>Answers from a company’s help articles, checks orders and passes the customer to a person when needed. One system serves several businesses without mixing their data. Passed all 17 test scenarios.</p>
+        <p class="tags"><span>LangGraph</span><span>FastAPI</span><span>SQLite</span><span>Gemini</span></p>
+        <p class="acts"><a class="btn primary small" href="https://support-agent-cyan-beta.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/support-agent" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="stage"><img src="assets/shots/ai-visual.webp" width="1280" height="800" loading="lazy" alt="Visual Document Search: answer marked on the page"></div>
+        <h4>Visual Document Search</h4>
+        <p class="meta">Finds answers in scans and charts</p>
+        <p>Ordinary search can’t see a scanned page or a chart. This app finds the right page, reads the picture and highlights where the answer came from. 19 of 20 test questions right.</p>
+        <p class="tags"><span>LangChain</span><span>Qdrant</span><span>Gemini vision</span></p>
+        <p class="acts"><a class="btn primary small" href="https://visual-search-xi.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/visual-search" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="stage"><img src="assets/shots/ai-financial.webp" width="1280" height="800" loading="lazy" alt="Financial Filings Analyst: answer with page citation"></div>
+        <h4>Financial Filings Analyst</h4>
+        <p class="meta">Answers with proof</p>
+        <p>Ask about the annual reports of AMD, American Express, Boeing and PepsiCo (1,073 pages). Each claim links to the exact page, and it says so when the reports don’t hold the answer. All 4 unanswerable test questions were refused.</p>
+        <p class="tags"><span>Custom RAG</span><span>BM25 + embeddings</span><span>FastAPI</span></p>
+        <p class="acts"><a class="btn primary small" href="https://financial-analyst-orcin.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/financial-analyst" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
+      </article>
+    </div>
+    <p class="fine under">These demos run on free AI quotas, so the first answer can take a little longer.</p>
+    </div>
+
+    <div data-group="auto">
+    <h3 class="sub reveal" id="auto">Automations and voice agents</h3>
+    <p class="intro reveal">Calls, emails, bookings and invoices handled in the background.</p>
+    <article class="feature lead-project voice glass reveal">
+      <div class="gallery media"><div class="stage"><video src="assets/media/voice.mp4" poster="assets/media/voice-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="AI Voice Receptionist: short video"></video><button type="button" class="play" aria-label="Play the AI Voice Receptionist video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/voice-proof.webp" aria-label="Open larger: the clinic’s sheet before and after the call"><img src="assets/media/voice-proof.webp" width="1280" height="960" loading="lazy" alt="AI Voice Receptionist: the clinic’s sheet before and after the call"></a><a class="zoom" hidden data-of="how" href="assets/media/voice-how.webp" aria-label="Open larger: the five steps of a call"><img src="assets/media/voice-how.webp" width="1280" height="960" loading="lazy" alt="AI Voice Receptionist: the five steps of a call"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/voice-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: the clinic’s sheet before and after the call"><img src="assets/media/voice-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: the five steps of a call"><img src="assets/media/voice-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+      <div class="feature-copy">
+        <p class="meta">Phone agent for a dental clinic</p>
+        <h3>AI Voice Receptionist</h3>
+        <p>Answers patient calls in English and Urdu, and books, moves or cancels appointments while the caller is on the line.</p>
+        <ul class="ticks"><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg>Finds the appointment and reads back the date, time and dentist</li><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg>Checks that the new time is free and asks for a yes</li><li><svg class="ic" viewBox="0 0 24 24"><use href="#i-check"/></svg>Updates Google Sheets and Google Calendar for the clinic</li></ul>
+        <p class="tags"><span>Retell AI</span><span>n8n</span><span>Google Sheets</span><span>Google Calendar</span></p>
+        <p class="fine">Turn the sound on. The audio is a real test call, shortened. The clinic is made up.</p>
+      </div>
+    </article>
+    <div class="cards three">
+      <article class="card glass reveal">
+        <div class="gallery media"><div class="stage"><video src="assets/media/booking.mp4" poster="assets/media/booking-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="Appointment Booking System: short video"></video><button type="button" class="play" aria-label="Play the Appointment Booking System video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/booking-proof.webp" aria-label="Open larger: the calendar, the confirmation email and the owner’s alert"><img src="assets/media/booking-proof.webp" width="1280" height="960" loading="lazy" alt="Appointment Booking System: the calendar, the confirmation email and the owner’s alert"></a><a class="zoom" hidden data-of="how" href="assets/media/booking-how.webp" aria-label="Open larger: every booking saved in one sheet"><img src="assets/media/booking-how.webp" width="1280" height="960" loading="lazy" alt="Appointment Booking System: every booking saved in one sheet"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/booking-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: the calendar, the confirmation email and the owner’s alert"><img src="assets/media/booking-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: every booking saved in one sheet"><img src="assets/media/booking-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+        <h4>Appointment Booking System</h4>
+        <p class="meta">No more double bookings</p>
+        <p>Checks Google Calendar, books the time if it is free and emails the customer either way. The owner gets a Telegram alert, and every booking lands in one sheet.</p>
+        <p class="tags"><span>n8n</span><span>Google Calendar</span><span>Gmail</span><span>Telegram</span></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="gallery media"><div class="stage"><video src="assets/media/support.mp4" poster="assets/media/support-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="AI Customer Support Agent: short video"></video><button type="button" class="play" aria-label="Play the AI Customer Support Agent video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/support-proof.webp" aria-label="Open larger: a routine question answered and a refund passed to the team"><img src="assets/media/support-proof.webp" width="1280" height="960" loading="lazy" alt="AI Customer Support Agent: a routine question answered and a refund passed to the team"></a><a class="zoom" hidden data-of="how" href="assets/media/support-how.webp" aria-label="Open larger: every conversation in one log"><img src="assets/media/support-how.webp" width="1280" height="960" loading="lazy" alt="AI Customer Support Agent: every conversation in one log"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/support-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: a routine question answered and a refund passed to the team"><img src="assets/media/support-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: every conversation in one log"><img src="assets/media/support-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+        <h4>AI Customer Support Agent</h4>
+        <p class="meta">Sensitive cases go to a person</p>
+        <p>Answers routine questions by email. Refunds, complaints and legal issues go to the team in Slack with the customer’s message and the reason.</p>
+        <p class="tags"><span>n8n</span><span>Groq</span><span>Gmail</span><span>Slack</span></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="gallery media"><div class="stage"><video src="assets/media/invoice.mp4" poster="assets/media/invoice-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="AI Invoice Processing: short video"></video><button type="button" class="play" aria-label="Play the AI Invoice Processing video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/invoice-proof.webp" aria-label="Open larger: every invoice in one sheet"><img src="assets/media/invoice-proof.webp" width="1280" height="960" loading="lazy" alt="AI Invoice Processing: every invoice in one sheet"></a><a class="zoom" hidden data-of="how" href="assets/media/invoice-how.webp" aria-label="Open larger: from the inbox to the spreadsheet"><img src="assets/media/invoice-how.webp" width="1280" height="960" loading="lazy" alt="AI Invoice Processing: from the inbox to the spreadsheet"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/invoice-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: every invoice in one sheet"><img src="assets/media/invoice-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: from the inbox to the spreadsheet"><img src="assets/media/invoice-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+        <h4>AI Invoice Processing</h4>
+        <p class="meta">From inbox to spreadsheet</p>
+        <p>Picks up PDF invoices from Gmail, reads the details with AI, files each one in Google Drive, adds it to the master sheet and emails a confirmation.</p>
+        <p class="tags"><span>n8n</span><span>Groq</span><span>Gmail</span><span>Google Sheets</span></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="gallery media"><div class="stage"><video src="assets/media/leads.mp4" poster="assets/media/leads-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="AI Lead Research Agent: short video"></video><button type="button" class="play" aria-label="Play the AI Lead Research Agent video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/leads-proof.webp" aria-label="Open larger: a full company profile with a score"><img src="assets/media/leads-proof.webp" width="1280" height="960" loading="lazy" alt="AI Lead Research Agent: a full company profile with a score"></a><a class="zoom" hidden data-of="how" href="assets/media/leads-how.webp" aria-label="Open larger: leads sorted by who to call first"><img src="assets/media/leads-how.webp" width="1280" height="960" loading="lazy" alt="AI Lead Research Agent: leads sorted by who to call first"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/leads-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: a full company profile with a score"><img src="assets/media/leads-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: leads sorted by who to call first"><img src="assets/media/leads-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+        <h4>AI Lead Research Agent</h4>
+        <p class="meta">Know the company before you call</p>
+        <p>Takes a plain list of leads, checks each website, researches the company with live web search and saves a profile with a score and an opening line.</p>
+        <p class="tags"><span>n8n</span><span>Groq</span><span>Web search</span><span>PostgreSQL</span></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="gallery media"><div class="stage"><video src="assets/media/social.mp4" poster="assets/media/social-cover.webp" width="1200" height="900" preload="none" playsinline controls aria-label="Social Media Content Generator: short video"></video><button type="button" class="play" aria-label="Play the Social Media Content Generator video"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></span></button><a class="zoom" hidden data-of="proof" href="assets/media/social-proof.webp" aria-label="Open larger: one topic turned into seven dated posts"><img src="assets/media/social-proof.webp" width="1280" height="960" loading="lazy" alt="Social Media Content Generator: one topic turned into seven dated posts"></a><a class="zoom" hidden data-of="how" href="assets/media/social-how.webp" aria-label="Open larger: from a topic to a week of posts"><img src="assets/media/social-how.webp" width="1280" height="960" loading="lazy" alt="Social Media Content Generator: from a topic to a week of posts"></a></div><div class="thumbs"><button type="button" data-show="video" aria-pressed="true" aria-label="Show the video"><img src="assets/media/social-cover.webp" width="1280" height="960" loading="lazy" alt=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button><button type="button" data-show="proof" aria-pressed="false" aria-label="Show photo: one topic turned into seven dated posts"><img src="assets/media/social-proof.webp" width="1280" height="960" loading="lazy" alt=""></button><button type="button" data-show="how" aria-pressed="false" aria-label="Show photo: from a topic to a week of posts"><img src="assets/media/social-how.webp" width="1280" height="960" loading="lazy" alt=""></button></div></div>
+        <h4>Social Media Content Generator</h4>
+        <p class="meta">A week of posts from one topic</p>
+        <p>Reads a topic from Google Sheets and writes seven dated posts, each with its own angle, ready to review in one sheet. A recorded run took 14 seconds.</p>
+        <p class="tags"><span>n8n</span><span>Groq</span><span>Google Sheets</span></p>
+        <p class="acts"><a class="btn primary small" href="https://github.com/Fahad13-jpg/OptimusAutomate_SocialMediaGenerator" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
+      </article>
+      <article class="card glass reveal">
+        <div class="stage whole"><img src="assets/shots/flow-email.svg" width="1280" height="640" loading="lazy" alt="n8n workflow: a Gmail trigger filters each email, an AI agent reads it and the reply is saved as a draft"></div>
+        <h4>AI Email Responder</h4>
+        <p class="meta">Replies drafted for you</p>
+        <p>Reads new Gmail messages, skips the ones that need no answer and drafts a reply for a person to review.</p>
+        <p class="tags"><span>n8n</span><span>Groq</span><span>Gmail</span></p>
+        <p class="acts"><a class="btn primary small" href="https://github.com/Fahad13-jpg/OptimusAutomate_EmailResponder" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
+      </article>
+    </div>
+    <p class="fine under">The n8n videos are animated from the workflows and use sample customers, invoices and companies.</p>
+    </div>
+
+    <div data-group="web">
+    <h3 class="sub reveal" id="web">More websites</h3>
+    <p class="intro reveal">Open any of them and try the customer side and the staff side.</p>
     <div class="cards">
       <article class="card glass reveal">
         <div class="gallery"><div class="stage"><img src="assets/shots/osei-home.webp" width="1280" height="800" loading="lazy" alt="Osei & Marlow: deadline planner"></div><div class="thumbs"><button type="button" data-src="assets/shots/osei-home.webp" data-alt="Osei & Marlow: deadline planner" aria-pressed="true" aria-label="Show deadline planner"><img src="assets/shots/osei-home.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/osei-desk.webp" data-alt="Osei & Marlow: the lawyers’ desk" aria-pressed="false" aria-label="Show the lawyers’ desk"><img src="assets/shots/osei-desk.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/osei-case.webp" data-alt="Osei & Marlow: the client’s case page" aria-pressed="false" aria-label="Show the client’s case page"><img src="assets/shots/osei-case.webp" width="1280" height="800" loading="lazy" alt=""></button><button type="button" data-src="assets/shots/osei-fees.webp" data-alt="Osei & Marlow: fee calculator" aria-pressed="false" aria-label="Show fee calculator"><img src="assets/shots/osei-fees.webp" width="1280" height="800" loading="lazy" alt=""></button></div></div>
@@ -198,89 +319,6 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
       </article>
     </div>
     <p class="fine under">The businesses are invented, so you can try every part of these sites, including the staff side.</p>
-
-    <h3 class="sub reveal" id="rag">RAG and AI agents</h3>
-    <div class="cards three">
-      <article class="card glass reveal">
-        <div class="stage"><img src="assets/shots/ai-excel.webp" width="1280" height="800" loading="lazy" alt="Document to Excel: invoices in a table with doubtful cells in yellow"></div>
-        <h4>Document to Excel</h4>
-        <p class="meta">No more typing in invoices</p>
-        <p>Drop in PDFs, scans or phone photos and download a clean Excel file. Every sum is added up again, and anything doubtful turns yellow, so you know what to check. Read 18 of 19 totals correctly on real receipts.</p>
-        <p class="tags"><span>LangChain</span><span>Gemini vision</span><span>FastAPI</span></p>
-        <p class="acts"><a class="btn primary small" href="https://document-to-excel.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/document-to-excel" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
-      </article>
-      <article class="card glass reveal">
-        <div class="stage"><img src="assets/shots/ai-whatsapp.webp" width="1280" height="800" loading="lazy" alt="WhatsApp Ordering Assistant: an order in the chat and on the team’s screen"></div>
-        <h4>WhatsApp Ordering Assistant</h4>
-        <p class="meta">Takes orders while you work</p>
-        <p>Customers ask about the menu and order in a normal chat. The total always comes from the real prices, and nothing is ordered until the customer says yes. Complaints go to a person. Passed 22 of 24 test conversations, shown in a simulator.</p>
-        <p class="tags"><span>LangGraph</span><span>Qdrant</span><span>FastAPI</span><span>WhatsApp API</span></p>
-        <p class="acts"><a class="btn primary small" href="https://whatsapp-assistant-fahad13.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/whatsapp-assistant" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
-      </article>
-      <article class="card glass reveal">
-        <div class="stage"><img src="assets/shots/ai-data.webp" width="1280" height="800" loading="lazy" alt="Data Chat: an answer with its chart"></div>
-        <h4>Data Chat</h4>
-        <p class="meta">Ask your spreadsheet a question</p>
-        <p>Upload Excel or CSV files and ask “Which store earned the most this year?” You get the number, a chart and the working behind it. Every figure is taken from your data by code, not written by the AI. 24 of 25 test questions right.</p>
-        <p class="tags"><span>LangGraph</span><span>SQL</span><span>Qdrant</span><span>FastAPI</span></p>
-        <p class="acts"><a class="btn primary small" href="https://data-chat-fahad13.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/data-chat" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
-      </article>
-      <article class="card glass reveal">
-        <div class="stage"><img src="assets/shots/ai-support.webp" width="1280" height="800" loading="lazy" alt="Multi-Business Support Agent: support chat"></div>
-        <h4>Multi-Business Support Agent</h4>
-        <p class="meta">Customer support that knows its limits</p>
-        <p>Answers from a company’s help articles, checks orders and passes the customer to a person when needed. One system serves several businesses without mixing their data. Passed all 17 test scenarios.</p>
-        <p class="tags"><span>LangGraph</span><span>FastAPI</span><span>SQLite</span><span>Gemini</span></p>
-        <p class="acts"><a class="btn primary small" href="https://support-agent-cyan-beta.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/support-agent" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
-      </article>
-      <article class="card glass reveal">
-        <div class="stage"><img src="assets/shots/ai-visual.webp" width="1280" height="800" loading="lazy" alt="Visual Document Search: answer marked on the page"></div>
-        <h4>Visual Document Search</h4>
-        <p class="meta">Finds answers in scans and charts</p>
-        <p>Ordinary search can’t see a scanned page or a chart. This app finds the right page, reads the picture and highlights where the answer came from. 19 of 20 test questions right.</p>
-        <p class="tags"><span>LangChain</span><span>Qdrant</span><span>Gemini vision</span></p>
-        <p class="acts"><a class="btn primary small" href="https://visual-search-xi.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/visual-search" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
-      </article>
-      <article class="card glass reveal">
-        <div class="stage"><img src="assets/shots/ai-financial.webp" width="1280" height="800" loading="lazy" alt="Financial Filings Analyst: answer with page citation"></div>
-        <h4>Financial Filings Analyst</h4>
-        <p class="meta">Answers with proof</p>
-        <p>Ask about the annual reports of AMD, American Express, Boeing and PepsiCo (1,073 pages). Each claim links to the exact page, and it says so when the reports don’t hold the answer. All 4 unanswerable test questions were refused.</p>
-        <p class="tags"><span>Custom RAG</span><span>BM25 + embeddings</span><span>FastAPI</span></p>
-        <p class="acts"><a class="btn primary small" href="https://financial-analyst-orcin.vercel.app" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Live demo</a><a class="btn ghost small" href="https://github.com/Fahad13-jpg/financial-analyst" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
-      </article>
-    </div>
-    <p class="fine under">These demos run on free AI quotas, so the first answer can take a little longer.</p>
-
-    <h3 class="sub reveal" id="auto">AI automations</h3>
-    <div class="cards">
-      <article class="card glass reveal">
-        <div class="thumb"><img src="assets/shots/flow-email.svg" width="1280" height="640" loading="lazy" alt="n8n workflow: a Gmail trigger filters each email, an AI agent reads it and the reply is saved as a draft"></div>
-        <h4>AI Email Responder</h4>
-        <p>Reads new Gmail messages, skips the ones that need no answer and drafts a reply for a person to review.</p>
-        <p class="tags"><span>n8n</span><span>Groq</span><span>Gmail</span></p>
-        <p class="acts"><a class="btn primary small" href="https://github.com/Fahad13-jpg/OptimusAutomate_EmailResponder" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
-      </article>
-      <article class="card glass reveal">
-        <div class="thumb"><img src="assets/shots/flow-social.svg" width="1280" height="640" loading="lazy" alt="n8n workflow: topics from Google Sheets become posts, with a second path that rewrites posts on request"></div>
-        <h4>Social Media Content Generator</h4>
-        <p>Turns one topic into 21 posts for LinkedIn, X and Instagram, and rewrites any post you flag in the sheet.</p>
-        <p class="tags"><span>n8n</span><span>Groq</span><span>Google Sheets</span></p>
-        <p class="acts"><a class="btn primary small" href="https://github.com/Fahad13-jpg/OptimusAutomate_SocialMediaGenerator" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>GitHub</a></p>
-      </article>
-      <article class="card glass reveal">
-        <div class="thumb flow" role="img" aria-label="Phone call to voice agent to calendar booking"><span><svg class="ic" viewBox="0 0 24 24"><use href="#i-phone"/></svg>Call</span><i></i><span class="hub"><svg class="ic" viewBox="0 0 24 24"><use href="#i-agent"/></svg>Voice agent</span><i></i><span><svg class="ic" viewBox="0 0 24 24"><use href="#i-cal"/></svg>Booking</span></div>
-        <h4>Dental Clinic AI Receptionist</h4>
-        <p>Answers calls in Urdu and English. It books, cancels and reschedules appointments, then updates the calendar and records.</p>
-        <p class="tags"><span>Retell AI</span><span>n8n</span><span>Google Calendar</span><span>PostgreSQL</span></p>
-        <p class="acts"><a class="btn primary small" href="https://drive.google.com/file/d/1sgKDrvGicjdLmr3-vQQIDqWChIbIqu_j/view" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><use href="#i-play"/></svg>Watch demo</a></p>
-      </article>
-      <article class="card glass reveal">
-        <div class="thumb flow" role="img" aria-label="Invoice email to language model to spreadsheet"><span><svg class="ic" viewBox="0 0 24 24"><use href="#i-mail"/></svg>Invoice</span><i></i><span class="hub"><svg class="ic" viewBox="0 0 24 24"><use href="#i-agent"/></svg>LLM extract</span><i></i><span><svg class="ic" viewBox="0 0 24 24"><use href="#i-db"/></svg>Tracker</span></div>
-        <h4>Invoice & Document Processor</h4>
-        <p>Reads PDF invoices from the inbox, extracts the fields, files each document in Drive, updates the tracker and emails a confirmation.</p>
-        <p class="tags"><span>n8n</span><span>Groq</span><span>Gmail</span><span>Google Drive</span></p>
-      </article>
     </div>
 
     <div class="more reveal"><p>More of my work is on GitHub, including <a href="https://studyhub-fahad.vercel.app/" target="_blank" rel="noopener">Folio Commons</a>, the runner-up at COMBITS 2025, <a href="https://rango-rose-3zz3.vercel.app/" target="_blank" rel="noopener">Rango Rose</a> in Next.js, a <a href="https://github.com/Fahad13-jpg/LittleLemon" target="_blank" rel="noopener">restaurant booking API</a> and a <a href="https://github.com/Fahad13-jpg/smile-atelier" target="_blank" rel="noopener">dental studio website</a> in development.</p><a class="btn ghost small" href="https://github.com/Fahad13-jpg?tab=repositories" target="_blank" rel="noopener"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg>See all repositories</a></div>
@@ -370,6 +408,7 @@ try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark'
 </main>
 
 <footer><div class="container"><p>© 2026 Muhammad Fahad</p><ul class="socials"><li><a href="https://wa.me/923175153405" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-whatsapp"/></svg></a></li><li><a href="https://www.instagram.com/muhammad.fahad.7127/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-instagram"/></svg></a></li><li><a href="https://www.linkedin.com/in/muhammad-f56/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-linkedin"/></svg></a></li><li><a href="https://github.com/Fahad13-jpg" target="_blank" rel="noopener" aria-label="GitHub"><svg class="br" viewBox="0 0 24 24" aria-hidden="true"><use href="#b-github"/></svg></a></li></ul><a class="icon-btn" href="#top" aria-label="Back to top"><svg class="ic" viewBox="0 0 24 24"><use href="#i-up"/></svg></a></div></footer>
+<dialog id="viewer" aria-label="Larger photo"><img alt=""><button type="button" aria-label="Close"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></dialog>
 <script src="script.js"></script>
 </body>
 </html>

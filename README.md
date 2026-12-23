@@ -20,7 +20,7 @@ Then open http://localhost:4173.
 
 - `index.html`: page content
 - `style.css`: layout, dark and light themes, motion
-- `script.js`: theme switch, screenshot galleries, contact form
-- `assets/`: images and CV
+- `script.js`: theme switch, screenshot galleries, project videos, contact form
+- `assets/`: images, project videos (`media/`) and CV
 
 Leadmorrow screenshots use sample data.
