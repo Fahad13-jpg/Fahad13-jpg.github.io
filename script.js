@@ -172,3 +172,14 @@ $('#form').addEventListener('submit', (e) => {
     $('#note').textContent = 'WhatsApp opened in a new tab. Press send there.';
   }
 });
+
+/* Video covers: load each one only when its video is close to the screen */
+(() => {
+  const vids = $$('video[data-poster]');
+  const show = (v) => { v.poster = v.dataset.poster; v.removeAttribute('data-poster'); };
+  if (!('IntersectionObserver' in window)) { vids.forEach(show); return; }
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { show(e.target); io.unobserve(e.target); }
+  }), { rootMargin: '400px 0px' });
+  vids.forEach((v) => io.observe(v));
+})();
