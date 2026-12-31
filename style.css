@@ -120,9 +120,9 @@ section { padding: 6rem 0; }
 .open { display: flex; align-items: center; gap: .6rem; margin-bottom: 1rem; font-size: .95rem; font-weight: 500; color: var(--muted); }
 .dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--green); }
 .hero-visual { position: relative; width: min(26rem, 78vw); aspect-ratio: 1; margin-inline: auto; }
-.portrait { position: absolute; inset: 6%; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 50% 32%, #7a55e0, #35227a 48%, #130e28 88%); box-shadow: 0 0 60px var(--glow); }
-.portrait img { position: absolute; left: 14%; top: 5%; width: 72%; max-width: none; }
-.portrait::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: linear-gradient(to top, rgba(22, 14, 48, .75), transparent 34%); box-shadow: inset 0 0 34px rgba(176, 154, 248, .4); }
+.portrait { position: absolute; inset: 6%; border-radius: 50%; overflow: hidden; background: var(--card-2); box-shadow: 0 0 60px var(--glow); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; }
+.portrait::after { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--line); }
 .ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--brand); }
 .r2 { inset: -8%; border: 1px dashed var(--line); animation: spin 40s linear infinite; }
 .r2 i { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); left: 50%; top: -5px; margin-left: -5px; }
